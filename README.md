@@ -65,14 +65,6 @@ Cloud, Networking & Developer Tools
       A network-traffic management and cybersecurity project exploring deep packet inspection, traffic identification, and controlled mitigation in managed network environments.
       <p><strong>Tech:</strong> Python · Scapy · pfSense · Raspberry Pi · Flask · React · FastMCP</p>
       <p align="center"><a href="https://github.com/Harishraghavv">View GitHub profile</a></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3 align="center">🎮 Smart Gaming Dashboard</h3>
-      <p align="center"><strong>Gaming Activity & Wellness Analytics</strong></p>
-      A dashboard concept for tracking gaming sessions, visualizing activity patterns, and presenting wellness-oriented insights.
-      <p><strong>Tech:</strong> Web Development · JavaScript · Analytics · AI concepts</p>
-      <p align="center"><a href="https://github.com/Harishraghavv">View GitHub profile</a></p>
-    </td>
   </tr>
 </table>
 </div>
